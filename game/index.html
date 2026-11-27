@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — a turkey escape game</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="hud">
+    <div class="hud-left">
+      <span id="level-label">LEVEL 1 · THE FARMYARD</span>
+      <span id="score-label">SCORE 0</span>
+      <span id="corn-label">🌽 0</span>
+    </div>
+    <div class="hud-mid">
+      <div id="progress-track"><div id="progress-fill"></div><span id="progress-label">🦃</span></div>
+    </div>
+    <div class="hud-right">
+      <span id="hearts-label">♥♥♥</span>
+      <span id="time-label">0:00</span>
+      <button id="help-btn" type="button" title="How to play (H)">?</button>
+      <button id="restart-btn" type="button" title="Restart (R)">↻</button>
+    </div>
+  </header>
+
+  <canvas id="game" width="960" height="540" aria-label="Turkey Run game canvas"></canvas>
+
+  <footer id="keys-hint">← → or A D to run · Space / ↑ / W to flap-jump (twice for a double flap) · ↓ / S to dive · P pause · R restart</footer>
+</div>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-panel">
+    <div id="overlay-kicker"></div>
+    <h1 id="overlay-title"></h1>
+    <p id="overlay-body"></p>
+    <div id="overlay-stats"></div>
+    <button id="overlay-btn" type="button"></button>
+    <div id="overlay-foot"></div>
+  </div>
+</div>
+
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
